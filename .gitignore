@@ -1,23 +1,20 @@
 .DS_Store
-node_modules
-/dist
+node_modules/
+dist/
 
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
 
-# local env files
-.env.local
-.env.*.local
+# Excel Data (too large for GitHub)
+backend/output/*.xlsx
+backend/output/~$*.xlsx
 
-# Log files
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-
-# Editor directories and files
-.idea
-.vscode
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+# Editor
+.idea/
+.vscode/
+*.swp
+*.mp4
+*.pptx

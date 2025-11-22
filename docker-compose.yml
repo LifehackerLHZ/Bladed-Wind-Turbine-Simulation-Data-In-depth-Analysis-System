@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+  # 后端服务
+  backend:
+    build: ./backend
+    container_name: bladed-backend
+    restart: always
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./backend/output:/app/output # 挂载数据目录，方便更新数据
+
+  # 前端服务
+  frontend:
+    build: 
+      context: .
+      dockerfile: Dockerfile
+    container_name: bladed-frontend
+    restart: always
+    ports:
+      - "5738:80" # 映射到服务器的 5738 端口，避免占用默认 80 端口
+    depends_on:
+      - backend
+

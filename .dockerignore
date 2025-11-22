@@ -1,0 +1,8 @@
+node_modules
+.git
+backend/output
+backend/__pycache__
+dist
+
+
+
